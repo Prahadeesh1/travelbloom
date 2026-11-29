@@ -1,0 +1,76 @@
+{
+  "countries": [
+    {
+      "id": 1,
+      "name": "Australia",
+      "cities": [
+        {
+          "name": "Sydney, Australia",
+          "imageUrl": "https://picsum.photos/seed/Sydney/600/400",
+          "description": "Harbour city known for its Opera House."
+        },
+        {
+          "name": "Melbourne, Australia",
+          "imageUrl": "https://picsum.photos/seed/Melbourne/600/400",
+          "description": "Laneway cafes, art and sport."
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "name": "Japan",
+      "cities": [
+        {
+          "name": "Tokyo, Japan",
+          "imageUrl": "https://picsum.photos/seed/Tokyo/600/400",
+          "description": "Neon districts and quiet shrines."
+        },
+        {
+          "name": "Kyoto, Japan",
+          "imageUrl": "https://picsum.photos/seed/Kyoto/600/400",
+          "description": "Historic temples and gardens."
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "name": "Brazil",
+      "cities": [
+        {
+          "name": "Rio de Janeiro, Brazil",
+          "imageUrl": "https://picsum.photos/seed/RiodeJaneiro/600/400",
+          "description": "Beaches under Sugarloaf Mountain."
+        },
+        {
+          "name": "Sao Paulo, Brazil",
+          "imageUrl": "https://picsum.photos/seed/SaoPaulo/600/400",
+          "description": "Food and culture megacity."
+        }
+      ]
+    }
+  ],
+  "temples": [
+    {
+      "name": "Angkor Wat, Cambodia",
+      "imageUrl": "https://picsum.photos/seed/AngkorWat/600/400",
+      "description": "Vast temple complex of the Khmer Empire."
+    },
+    {
+      "name": "Taj Mahal, India",
+      "imageUrl": "https://picsum.photos/seed/TajMahal/600/400",
+      "description": "White marble mausoleum in Agra."
+    }
+  ],
+  "beaches": [
+    {
+      "name": "Bora Bora, French Polynesia",
+      "imageUrl": "https://picsum.photos/seed/BoraBora/600/400",
+      "description": "Turquoise lagoon and overwater bungalows."
+    },
+    {
+      "name": "Copacabana Beach, Brazil",
+      "imageUrl": "https://picsum.photos/seed/CopacabanaBeach/600/400",
+      "description": "Famous Rio shoreline with lively promenade."
+    }
+  ]
+}
